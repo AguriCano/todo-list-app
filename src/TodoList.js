@@ -121,11 +121,10 @@ function TodoList() {
               There are no tasks. Add a new one!
             </p>
           ) : (
-            <ul role="list" aria-label="Task list" className="todo-list">
+            <ul aria-label="Task list" className="todo-list">
               {todos.map((todo, index) => (
                 <li 
                   key={todo.id} 
-                  role="listitem"
                   className={`todo-item ${todo.completed ? 'completed-item' : ''}`}
                   aria-label={`Tarea ${index + 1}: ${todo.text}`}
                 >
